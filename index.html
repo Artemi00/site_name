@@ -56,10 +56,6 @@
     padding: 110px 48px 90px;
     max-width: 1100px;
     margin: 0 auto;
-    display: grid;
-    grid-template-columns: 1.2fr 1fr;
-    gap: 48px;
-    align-items: end;
     border-bottom: 1px solid var(--line);
   }
 
@@ -78,21 +74,6 @@
     letter-spacing: -1px;
   }
   .hero h1 em { font-style: italic; color: var(--accent); }
-
-  .hero-side {
-    border-left: 1px solid var(--line);
-    padding-left: 32px;
-    font-size: 1rem;
-    color: var(--muted);
-  }
-  .hero-side p + p { margin-top: 14px; }
-  .hero-side .note {
-    margin-top: 20px;
-    font-size: 0.82rem;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    color: var(--accent);
-  }
 
   /* ---------- Секции ---------- */
   section {
@@ -349,15 +330,7 @@
     header { padding: 18px 24px; }
     section { padding: 60px 24px; }
     .hero {
-      grid-template-columns: 1fr;
       padding: 70px 24px 60px;
-      gap: 32px;
-    }
-    .hero-side {
-      border-left: none;
-      border-top: 1px solid var(--line);
-      padding-left: 0;
-      padding-top: 24px;
     }
     .definition { grid-template-columns: 1fr; gap: 32px; }
     .compare { padding: 70px 24px; }
@@ -379,11 +352,6 @@
     <div>
       <div class="kicker">Учебный проект · описание сервиса</div>
       <h1>Онлайн-прокат<br><em>книг</em></h1>
-    </div>
-    <div class="hero-side">
-      <p>Страница описывает, что такое онлайн-прокат книг, из каких частей состоит сервис и как он работает с точки зрения пользователя.</p>
-      <p>Материал оформлен как учебный разбор: определение, принципы, этапы и форматы — без коммерческих предложений.</p>
-      <div class="note">Демонстрационный сайт · 2025</div>
     </div>
   </section>
 
